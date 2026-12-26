@@ -165,7 +165,7 @@ flowchart TB
     contexto -->|"não"| ouvido["Perigo ouvido, e se sabe<br/>por qual linha"]
 ```
 
-O primeiro passo é ler o que foi digitado. O programa ignora acento, maiúscula e letra repetida, abre as abreviações e reconhece a palavra pelo som, e assim "corimento", "samguinho" e "coceeeeira" viram palavras do dicionário. Uma letra errada também passa, mas só numa lista curta de palavras. Corrigir tudo parecia melhor e era pior, porque a mesma regra, aplicada ao vocabulário inteiro, lia "amanhã" como "apanha" e "horário" como "ovário". As formas de cada palavra, com conjugação, plural e diminutivo, também são geradas aqui, porque os radicalizadores prontos erram onde não podem. Testado com estas palavras, o Snowball juntou "ferida" com "férias" e "matar" com "matéria".
+O primeiro passo é ler o que foi digitado. O programa ignora acento, maiúscula e letra repetida, abre as abreviações e reconhece a palavra pelo som, e assim "corimento", "samguinho" e "coceeeeira" viram palavras do dicionário. Uma letra errada também passa, mas só numa lista curta de palavras. Corrigir tudo parecia melhor e era pior, porque a mesma regra, aplicada ao vocabulário inteiro, lia "amanhã" como "apanha" e "horário" como "ovário". As formas de cada palavra, com conjugação, plural e diminutivo, também são geradas aqui, porque os radicalizadores prontos erram onde não podem. Testado com estas palavras sem acento, como quase todo mundo digita, o Snowball juntou "ferida" com "férias" e "matar" com "matéria".
 
 O segundo passo tira da frase o que só parece perigo. São 105 expressões do dia a dia, como "morrendo de vergonha", que somem antes de qualquer busca. O terceiro procura as 600 linhas do léxico, na ordem violência, sofrimento, sintoma, caso especial, pedido de pessoa e pedido para parar.
 
@@ -464,7 +464,7 @@ Para levar a ideia a outra língua, a arquitetura se aproveita inteira, com o po
 
 A leitura da negação e de quem se fala segue dois artigos, consultados no PubMed. O NegEx está em Chapman e colegas, *A simple algorithm for identifying negated findings and diseases in discharge summaries*, Journal of Biomedical Informatics, 2001, [doi.org/10.1006/jbin.2001.1029](https://doi.org/10.1006/jbin.2001.1029). O ConText está em Harkema e colegas, *ConText: an algorithm for determining negation, experiencer, and temporal status from clinical reports*, na mesma revista, 2009, [doi.org/10.1016/j.jbi.2009.05.002](https://doi.org/10.1016/j.jbi.2009.05.002).
 
-As respostas vêm da Portaria Conjunta SAES/SECTICS nº 13, de 29/07/2025, da Lei nº 14.737, de 27/11/2023, e de materiais do INCA e do Ministério da Saúde. Cada ficha em `cards/` traz a sua fonte, o endereço e o dia da conferência.
+As respostas vêm da Portaria Conjunta SAES/SECTICS nº 13, de 29/07/2025, da Lei nº 14.737, de 27/11/2023, e da página do INCA para a população. Cada ficha em `cards/` traz a sua fonte, o endereço e o dia da conferência.
 
 ## Licença
 
