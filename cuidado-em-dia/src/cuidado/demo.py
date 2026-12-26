@@ -1,4 +1,4 @@
-"""One made-up person and a made-up week. Replace it when data/make_people.py exists."""
+"""One made-up person and a made-up week. The real records and the real agenda go here."""
 
 from datetime import date, datetime, time, timedelta
 
