@@ -46,7 +46,6 @@ dependencies = [
     "loguru>=0.7.0",
 
     # Security
-    "python-jose[cryptography]>=3.3.0",
     "passlib[bcrypt]>=1.7.4",
     "python-multipart>=0.0.6",
 ]
