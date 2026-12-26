@@ -571,9 +571,7 @@ See attached file: `/docs/security/BREACH_NOTIFICATION_TEMPLATES.md`
 
 - **Version**: 1.0
 - **Status**: Final
-- **Classification**: Confidential - Internal Use Only
 - **Next Review Date**: 2025-12-11
-- **Owner**: Security & Compliance Review Agent
 - **Approvers**:
   - Legal Counsel: TBD
   - Data Protection Officer: TBD
