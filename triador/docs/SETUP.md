@@ -97,7 +97,6 @@ The project will create these directories automatically:
 - `.data/` - Database and vector store files
 - `.data/uploads/` - Uploaded files
 - `logs/` - Application logs
-- `.swarm/` - Coordination memory
 
 ## Common Issues
 
