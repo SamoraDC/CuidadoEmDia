@@ -930,7 +930,6 @@ All reviewers MUST complete:
 - **Version**: 1.0
 - **Last Updated**: 2025-11-11
 - **Next Review**: 2025-12-11
-- **Owner**: Security & Compliance Review Agent
 
 ---
 
