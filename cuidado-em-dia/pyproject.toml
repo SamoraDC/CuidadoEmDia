@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Assistant that takes over when a person answers a cervical screening reminder"
 readme = "README.md"
 license = "MIT"
+authors = [{ name = "Davi Castro Samora" }]
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
