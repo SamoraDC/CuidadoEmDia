@@ -157,7 +157,7 @@ flowchart TB
     context -->|"no"| danger["Danger heard, and it is<br/>known by which line"]
 ```
 
-The first step is to read what was typed. The program ignores accents, capitals and repeated letters, opens the abbreviations and recognizes a word by its sound, so "corimento", "samguinho" and "coceeeeira" turn into the dictionary words for discharge, a little blood and itching. One wrong letter is also fine, but only in a short list of words. Correcting everything looked better and was worse, because the same rule, let loose on the whole vocabulary, read "amanhã" (tomorrow) as "apanha" (gets beaten) and "horário" (time slot) as "ovário" (ovary). The forms of each word, with conjugation, plural and diminutive, are also made here, because ready-made stemmers go wrong where they cannot. Tried on these words, Snowball put "ferida" (sore) together with "férias" (holidays), and "matar" (to kill) together with "matéria" (school subject).
+The first step is to read what was typed. The program ignores accents, capitals and repeated letters, opens the abbreviations and recognizes a word by its sound, so "corimento", "samguinho" and "coceeeeira" turn into the dictionary words for discharge, a little blood and itching. One wrong letter is also fine, but only in a short list of words. Correcting everything looked better and was worse, because the same rule, let loose on the whole vocabulary, read "amanhã" (tomorrow) as "apanha" (gets beaten) and "horário" (time slot) as "ovário" (ovary). The forms of each word, with conjugation, plural and diminutive, are also made here, because ready-made stemmers go wrong where they cannot. Tried on these words without the accents, the way most people type, Snowball put "ferida" (sore) together with "férias" (holidays), and "matar" (to kill) together with "matéria" (school subject).
 
 The second step takes out of the sentence what only sounds like danger. There are 105 everyday expressions, such as "morrendo de vergonha", dying of shame, which are gone before anything is looked for. The third step looks for the 600 lines of the lexicon, in the order violence, distress, symptom, special case, asking for a person and asking to stop.
 
@@ -456,7 +456,7 @@ To take the idea to another language, the architecture carries over whole, with 
 
 The reading of denials and of who a sentence is about follows two articles, found through PubMed. NegEx is in Chapman and colleagues, *A simple algorithm for identifying negated findings and diseases in discharge summaries*, Journal of Biomedical Informatics, 2001, [doi.org/10.1006/jbin.2001.1029](https://doi.org/10.1006/jbin.2001.1029). ConText is in Harkema and colleagues, *ConText: an algorithm for determining negation, experiencer, and temporal status from clinical reports*, in the same journal, 2009, [doi.org/10.1016/j.jbi.2009.05.002](https://doi.org/10.1016/j.jbi.2009.05.002).
 
-The answers come from Brazilian official sources, the joint ordinance SAES/SECTICS no. 13 of 29 July 2025, Law no. 14,737 of 27 November 2023, and material from INCA, the national cancer institute, and the Ministry of Health. Each card in `cards/` carries its source, the address and the day it was checked.
+The answers come from Brazilian official sources, the joint ordinance SAES/SECTICS no. 13 of 29 July 2025, Law no. 14,737 of 27 November 2023, and the page for the public of INCA, the national cancer institute. Each card in `cards/` carries its source, the address and the day it was checked.
 
 ## License
 
