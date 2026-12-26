@@ -135,8 +135,8 @@
 #*.sage.py
 
 # Environments
-#.env
-#.envrc
+.env
+.envrc
 #.venv
 #env/
 #venv/
@@ -210,10 +210,10 @@
 #.claude/settings.local.json
 #.mcp.json
 #claude-flow.config.json
-#.swarm/
-#.hive-mind/
-#.claude-flow/
-#memory/
+/.swarm/
+/.hive-mind/
+/.claude-flow/
+/memory/
 #coordination/
 #memory/claude-flow-data.json
 #memory/sessions/*
@@ -229,7 +229,7 @@
 #*.sqlite
 #*.sqlite-journal
 #*.sqlite-wal
-#claude-flow
+/claude-flow
 # Removed Windows wrapper files per user request
 #hive-mind-prompt-*.txt
 
